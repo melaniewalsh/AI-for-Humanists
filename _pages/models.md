@@ -23,17 +23,17 @@ These models are the best for uses where you are describing in words the output 
 
 As a cloud-based system, all your information must be processed on a system owned by a large web company. While there is some question about whether a company like OpenAI will ever do anything with that data, if they do decide to, there is nothing you can really do to stop them. It's up to you to decide if you're ok with that.
 
-### ChatGPT 3.5 / GPT 4 / GPT o1
+### ChatGPT / GPT 4, 5
 
-These models are provided by OpenAI, and are operated by Microsoft. The o1 models, introduced in September 2024, are meant to provide more in-depth reasoning capabilities.
+These models are provided by OpenAI. ChatGPT is an interface to a number of different underlying models, such as GPT 5.
 
 ### Claude
 
-Similar to ChatGPT, Claude is provided by Anthropic, which has ties to Amazon.
+Similar to ChatGPT, Claude is provided by Anthropic, which has ties to Amazon. Claude Code is a command-line interface to a coding agent, which constructs code based on user requests.
 
 ### Gemini
 
-Similar to ChatGPT, but provided by Google.
+Similar to ChatGPT, but provided by Google. Student/educator accounts are available.
 
 ## Medium, Locally runnable models
 
@@ -86,7 +86,7 @@ The [GLiNER](https://huggingface.co/gliner-community) family of models is specia
 
 The ancestor of ChatGPT from OpenAI. It is the best small model for generating text.
 
-### T5 / mT5 / byT5
+### T5 / mT5 / byT5 / GemmaT5
 
 These models from Google are encoder-decoder models that balance encoding text as vectors and generating new text. They are a good option for information extraction. The mT5 multilingual model has a more flexible tokenizer than base T5. The byT5 model operates only at the level of individual bytes, so it gets great ability to deal with arbitrary text in exchange for less efficient operation. The byT5 model has been especially successful for OCR correction because the task requires analyzing character-level patterns. 
 
