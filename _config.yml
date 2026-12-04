@@ -21,7 +21,7 @@ github_username: melaniewalsh/BERT-4-Humanists
 minimal_mistakes_skin: dark
 search: true
 logo: "/assets/images/BERT-tiny-logo-color.png"
-url: "http://www.bertforhumanists.org/"
+url: "http://aiforhumanists.com/"
 analytics:
   provider: "google-gtag"
   google:
